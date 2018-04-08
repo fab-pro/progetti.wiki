@@ -1,0 +1,12 @@
+Welcome to the progetti wiki!
+Gli studenti iscritti possono creare pagine e inserire immagini
+
+Ogni pagina iniziale deve chiamarsi come il Cognome dello studente
+
+
+[[Bianchi]]
+
+[[Rossi]]
+
+[[Cognome]]
+
